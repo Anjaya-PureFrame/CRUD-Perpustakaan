@@ -28,13 +28,13 @@ Aplikasi web CRUD sederhana untuk pengelolaan perpustakaan menggunakan **Python 
 ## Tangkapan Layar (Screenshot) Aplikasi
 
 ### 1. Halaman Daftar Buku (Read)
-![Daftar Buku](screenshots/01_daftar_buku.png)
+![Daftar Buku](screenshots/halaman-depan-buku.png)
 
 ### 2. Form Tambah / Edit Buku (Create & Update)
-![Form Buku](screenshots/02_form_buku.png)
+![Form Buku](screenshots/halaman-tambah-buku.png)
 
 ### 3. Halaman Data Peminjaman (Read with JOIN)
-![Daftar Peminjaman](screenshots/03_daftar_peminjaman.png)
+![Daftar Peminjaman](screenshots/halaman-depan-peminjaman.png)
 
 ### 4. Form Catat Peminjaman (Create)
-![Form Peminjaman](screenshots/04_form_peminjaman.png)
+![Form Peminjaman](screenshots/halaman-pinjam.png)
